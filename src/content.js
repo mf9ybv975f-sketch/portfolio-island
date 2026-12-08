@@ -1,6 +1,25 @@
 import data from "./portfolio.json" with { type: "json" };
 import { normalizePortfolio } from "./schema.js";
-export const {profile, categories} = normalizePortfolio(data);
+
+const BASE_URL = (import.meta.env && import.meta.env.BASE_URL) || "/";
+const withBase = (value) =>
+  typeof value === "string" && value.startsWith("/assets/")
+    ? BASE_URL + value.slice(1)
+    : value;
+const prefixAssets = (node, seen = new WeakSet()) => {
+  if (Array.isArray(node)) return node.map((n) => prefixAssets(n, seen));
+  if (node && typeof node === "object") {
+    if (seen.has(node)) return node;
+    seen.add(node);
+    for (const key of Object.keys(node)) node[key] = prefixAssets(node[key], seen);
+    return node;
+  }
+  return withBase(node);
+};
+
+const normalized = normalizePortfolio(data);
+export const profile = prefixAssets(normalized.profile);
+export const categories = prefixAssets(normalized.categories);
 export const themes = {
   forest: {
     name: "森屿",
