@@ -102,13 +102,8 @@ function openWork(i) {
 }
 function navigate(i) {
   begin();
-  closeWork();
-  if (webglFailed) {
-    openWork(i);
-    return;
-  }
-  island?.travelTo(i);
-  $("walk-status").textContent = `正在走向 · ${categories[i].short}`;
+  closeWork(false);
+  openWork(i);
 }
 document
   .querySelectorAll("[data-camp]")
@@ -212,11 +207,11 @@ try {
     },
     onArrive: openWork,
     onLeave: () => {
-      if (active >= 0) closeWork();
+      if (active >= 0) closeWork(false);
     },
     onMove: () => {
       begin();
-      closeWork();
+      closeWork(false);
     },
     onBoundary: toast,
   });
