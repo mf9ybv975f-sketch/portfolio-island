@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "沈娇妮",
+    "title": "沈娇妮全能小岛",
+    "subtitle": "A VERSATILE ISLAND",
+    "education": "2027 届 · 浙江理工大学 · 新闻与传播（新媒体与舆情监测）硕士",
+    "intro": "",
+    "links": []
+  },
+  "modules": [
+    {
+      "id": "video",
+      "name": "视频作品",
+      "short": "影像营地",
+      "kind": "gallery",
+      "intro": "",
+      "items": [
+        {
+          "title": "《遇见良渚：智能重启五千年》",
+          "competition": "第二届中国研究生「文化中国」两创大赛",
+          "story": "围绕儿童受众做原创 IP，现代女孩朵朵穿越五千年良渚，与阿玉、阿琮一同帮助先民抗洪的冒险故事。",
+          "summary": "",
+          "process": [
+            "故事创作",
+            "IP创作",
+            "绘本生成",
+            "成片剪辑"
+          ],
+          "production": [
+            {
+              "title": "故事开发",
+              "text": "搭出朵朵穿越千年、与先民一同抗洪的冒险主线。"
+            },
+            {
+              "title": "元素提取",
+              "text": "从稻谷、玉琮、草裹泥、符号与城邦中提炼视觉母题。"
+            },
+            {
+              "title": "IP 创作",
+              "text": "AI 生成阿玉、阿琮与朵朵的形象与性格。"
+            },
+            {
+              "title": "分镜",
+              "text": "逐镜拆分场景、景别与节奏，落成 27 页脚本。"
+            },
+            {
+              "title": "统一画面与风格",
+              "text": "对齐人物、色彩与笔触，管理素材与成稿。"
+            },
+            {
+              "title": "优化视觉排版",
+              "text": "依据眼动测试结果，调整图文位置与画面层次。"
+            }
+          ],
+          "galleries": {
+            "elements": {
+              "title": "元素提取 · 原型到角色形象",
+              "note": "从原型提取纹样元素，再汇入角色创作，生成阿琮、阿玉的形象与配色。",
+              "cols": [
+                {
+                  "cells": [
+                    {
+                      "image": "/assets/production/element-1.png",
+                      "label": "神徽原型"
+                    },
+                    {
+                      "image": "/assets/production/element-3.png",
+                      "label": "纹样原型"
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    {
+                      "image": "/assets/production/element-2.png",
+                      "label": "提取元素"
+                    },
+                    {
+                      "image": "/assets/production/element-4.png",
+                      "label": "提取元素"
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    {
+                      "image": "/assets/ip/congcong.png",
+                      "label": "阿琮"
+                    },
+                    {
+                      "image": "/assets/ip/yuyu.png",
+                      "label": "阿玉"
+                    }
+                  ]
+                }
+              ]
+            },
+            "storyboard": {
+              "title": "分镜脚本 · 画面管理表",
+              "image": "/assets/production/storyboard.png",
+              "caption": "分镜与画面管理表：分镜 ID、场景描述、核心要素、情绪氛围与分镜图片"
+            }
+          },
+          "kicker": "AI 动态绘本 · 2025.09–2025.11 · 国家级三等奖",
+          "hero": {
+            "image": "/assets/liangzhu-cover.jpg",
+            "alt": "《遇见良渚》项目汇报 PPT 封面"
+          },
+          "metrics": [
+            {
+              "value": "27 页",
+              "label": "中英双语绘本"
+            },
+            {
+              "value": "5 分半",
+              "label": "动态绘本成片"
+            },
+            {
+              "value": "1000+",
+              "label": "双语发布获赞"
+            }
+          ],
+          "characters": [
+            {
+              "name": "阿玉",
+              "en": "Yuyu",
+              "role": "睿智沉静的引导者",
+              "image": "/assets/ip/yuyu.png"
+            },
+            {
+              "name": "阿琮",
+              "en": "Congcong",
+              "role": "活泼可爱的守护者",
+              "image": "/assets/ip/congcong.png"
+            }
+          ],
+          "book": {
+            "label": "绘本",
+            "title": "中英双语绘本 · 全 27 页",
+            "pages": [
+              "/assets/book/page-01.jpg",
+              "/assets/book/page-02.jpg",
+              "/assets/book/page-03.jpg",
+              "/assets/book/page-04.jpg",
+              "/assets/book/page-05.jpg",
+              "/assets/book/page-06.jpg",
+              "/assets/book/page-07.jpg",
+              "/assets/book/page-08.jpg",
+              "/assets/book/page-09.jpg",
+              "/assets/book/page-10.jpg",
+              "/assets/book/page-11.jpg",
+              "/assets/book/page-12.jpg",
+              "/assets/book/page-13.jpg",
+              "/assets/book/page-14.jpg",
+              "/assets/book/page-15.jpg",
+              "/assets/book/page-16.jpg",
+              "/assets/book/page-17.jpg",
+              "/assets/book/page-18.jpg",
+              "/assets/book/page-19.jpg",
+              "/assets/book/page-20.jpg",
+              "/assets/book/page-21.jpg",
+              "/assets/book/page-22.jpg",
+              "/assets/book/page-23.jpg",
+              "/assets/book/page-24.jpg",
+              "/assets/book/page-25.jpg",
+              "/assets/book/page-26.jpg",
+              "/assets/book/page-27.jpg"
+            ]
+          },
+          "result": "第二届中国研究生「文化中国」两创大赛国家级三等奖",
+          "film": {
+            "label": "动态绘本 · 成片片段",
+            "clips": [
+              {
+                "src": "/assets/film/clip-1.mp4",
+                "poster": "/assets/film/clip-1.jpg"
+              },
+              {
+                "src": "/assets/film/clip-2.mp4",
+                "poster": "/assets/film/clip-2.jpg"
+              },
+              {
+                "src": "/assets/film/clip-3.mp4",
+                "poster": "/assets/film/clip-3.jpg"
+              },
+              {
+                "src": "/assets/film/clip-4.mp4",
+                "poster": "/assets/film/clip-4.jpg"
+              },
+              {
+                "src": "/assets/film/clip-5.mp4",
+                "poster": "/assets/film/clip-5.jpg"
+              },
+              {
+                "src": "/assets/film/clip-6.mp4",
+                "poster": "/assets/film/clip-6.jpg"
+              }
+            ]
+          },
+          "short": "AI动态绘本"
+        },
+        {
+          "title": "《赛博恐龙纪元之旅》宣传片",
+          "competition": "第五届全国 / 浙江省第十四届会展策划创意大赛",
+          "summary": "",
+          "kicker": "AIGC 宣传片 · 2024.09–2024.11 · 国家级一等奖 · 省级一等奖",
+          "metrics": [
+            {
+              "value": "5 分钟",
+              "label": "宣传片成片"
+            },
+            {
+              "value": "3 个",
+              "label": "串联的互动展台"
+            },
+            {
+              "value": "20 页",
+              "label": "展陈策划案"
+            }
+          ],
+          "story": "以三叠纪—侏罗纪—白垩纪为线索，用 VR、AR 与皮影互动带孩子走进恐龙时代，IP「安元元」串联三大展台。",
+          "process": [
+            "故事策划",
+            "IP 创作",
+            "展台设计",
+            "PPT · 成片剪辑"
+          ],
+          "production": [
+            {
+              "title": "背景调研",
+              "text": "分析博物馆客流与儿童科普习惯，确定 VR/AR 智能展陈方向。"
+            },
+            {
+              "title": "故事线策划",
+              "text": "以三叠纪、侏罗纪、白垩纪串联恐龙出生、搏斗、灭亡三段剧情。"
+            },
+            {
+              "title": "IP 创作",
+              "text": "基于霸王龙原型进行 AIGC 形象生成，经提示词调优与风格一致性校准，产出 IP「安元元」：红领巾搭配蓝紫色科技感配色，形成统一视觉识别。"
+            },
+            {
+              "title": "展台设计",
+              "text": "围绕孵化实验室、VR 万雄争霸、龙影皮影三大展台，通过 AIGC 产出概念方案与展陈视觉，并校准整体场景风格。"
+            },
+            {
+              "title": "PPT 设计 + 宣传片成片剪辑",
+              "text": "完成 20 页展陈策划案 PPT 的排版与视觉包装，并剪辑 5 分钟宣传片成片。"
+            }
+          ],
+          "hero": {
+            "image": "/assets/dinosaur/plan-01.jpg",
+            "alt": "《赛博恐龙纪元之旅》策划案封面"
+          },
+          "characters": [
+            {
+              "name": "安元元",
+              "en": "Anyuan",
+              "role": "展会IP",
+              "image": "/assets/ip/anyuan.png"
+            }
+          ],
+          "book": {
+            "label": "策划案",
+            "title": "展陈策划案 · 全 20 页",
+            "pages": [
+              "/assets/dinosaur/plan-01.jpg",
+              "/assets/dinosaur/plan-02.jpg",
+              "/assets/dinosaur/plan-03.jpg",
+              "/assets/dinosaur/plan-04.jpg",
+              "/assets/dinosaur/plan-05.jpg",
+              "/assets/dinosaur/plan-06.jpg",
+              "/assets/dinosaur/plan-07.jpg",
+              "/assets/dinosaur/plan-08.jpg",
+              "/assets/dinosaur/plan-09.jpg",
+              "/assets/dinosaur/plan-10.jpg",
+              "/assets/dinosaur/plan-11.jpg",
+              "/assets/dinosaur/plan-12.jpg",
+              "/assets/dinosaur/plan-13.jpg",
+              "/assets/dinosaur/plan-14.jpg",
+              "/assets/dinosaur/plan-15.jpg",
+              "/assets/dinosaur/plan-16.jpg",
+              "/assets/dinosaur/plan-17.jpg",
+              "/assets/dinosaur/plan-18.jpg",
+              "/assets/dinosaur/plan-19.jpg",
+              "/assets/dinosaur/plan-20.jpg"
+            ]
+          },
+          "video": {
+            "src": "/assets/dinosaur/promo.mp4",
+            "label": "宣传片 · 完整成片"
+          },
+          "short": "会展赛博宣传片"
+        },
+        {
+          "title": "《超能更超神》",
+          "competition": "第 17 届全国大学生广告艺术大赛",
+          "story": "以「天庭述职大会」为框架，把运动洗护的祛味、抑菌、护衣卖点转成神话喜剧",
+          "summary": "",
+          "kicker": "品牌微电影 · 2025.03–2025.06",
+          "process": [
+            "剧本创作",
+            "分镜脚本",
+            "拍摄演绎",
+            "成片剪辑"
+          ],
+          "production": [
+            {
+              "title": "剧本开发",
+              "text": "AI 辅助发散人物与桥段创意，围绕祛味、抑菌、护衣三大卖点，借后羿、河神、愚公三位神话人物的职场窘境，把产品痛点转成可表演的喜剧桥段。"
+            },
+            {
+              "title": "角色设定",
+              "text": "王母主持天庭述职，后羿、河神、愚公分别对应汗味、衣物变形与细菌感染三条痛点，形象与性格在选角阶段对齐。"
+            },
+            {
+              "title": "分镜脚本",
+              "text": "拆成 5 场戏、18 个镜号，逐镜标定景别、摄法、画面与台词 / 声音，形成可执行的拍摄脚本。"
+            },
+            {
+              "title": "拍摄与演绎",
+              "text": "教室、操场、游泳馆三场实景拍摄，配合群演与方言口音，放大神话人物打工人化的喜剧反差。"
+            },
+            {
+              "title": "成片剪辑",
+              "text": "Premiere 完成节奏剪辑、音效与字幕包装，成片 2 分钟，落版品牌口号「超能随行，运动轻盈」。"
+            }
+          ],
+          "hero": {
+            "image": "/assets/chaoneng/cover.jpg",
+            "alt": "《超能更超神》开场「天庭述职大会」标题帧"
+          },
+          "metrics": [
+            {
+              "value": "18 个",
+              "label": "分镜表镜号，逐镜标景别、摄法与声音"
+            },
+            {
+              "value": "2 分钟",
+              "label": "成片时长，Premiere 剪辑"
+            },
+            {
+              "value": "4 位",
+              "label": "主演，兼参与后期协作"
+            }
+          ],
+          "characters": [
+            {
+              "name": "后羿",
+              "en": "Houyi",
+              "role": "射日达人，被汗味晃了靶心",
+              "image": "/assets/chaoneng/ip-houyi.png"
+            },
+            {
+              "name": "王母",
+              "en": "Wangmu",
+              "role": "天庭述职大会主持",
+              "image": "/assets/chaoneng/ip-wangmu.png"
+            },
+            {
+              "name": "河神",
+              "en": "Heshen",
+              "role": "游泳馆摸鱼的打工人",
+              "image": "/assets/chaoneng/ip-heshen.png"
+            },
+            {
+              "name": "愚公",
+              "en": "Yugong",
+              "role": "搬砖十年的病弱打工人",
+              "image": "/assets/chaoneng/ip-yugong.png"
+            }
+          ],
+          "idea": {
+            "title": "创意构思",
+            "lead": "王母主持天庭述职、念出投诉榜，三人窘境对应三大卖点",
+            "map": [
+              {
+                "person": "后羿",
+                "gag": "射偏星期日 · 双休变 007",
+                "sell": "祛味"
+              },
+              {
+                "person": "河神",
+                "gag": "摸鱼沉底 · 泳衣撕裂变形",
+                "sell": "护衣"
+              },
+              {
+                "person": "愚公",
+                "gag": "搬不动压力山 · 细菌感染",
+                "sell": "抑菌"
+              }
+            ],
+            "end": "超能产品逐一化解 ·「超能随行，运动轻盈」"
+          },
+          "frames": {
+            "title": "代表分镜",
+            "clips": [
+              {
+                "image": "/assets/chaoneng/frame-01.jpg",
+                "caption": "后羿 · 汗味扰人"
+              },
+              {
+                "image": "/assets/chaoneng/frame-02.jpg",
+                "caption": "河神 · 工服撕裂"
+              },
+              {
+                "image": "/assets/chaoneng/frame-03.jpg",
+                "caption": "愚公 · 搬不动压力山"
+              },
+              {
+                "image": "/assets/chaoneng/frame-04.jpg",
+                "caption": "三人 · 哭诉窘境"
+              },
+              {
+                "image": "/assets/chaoneng/frame-05.jpg",
+                "caption": "超能产品 · 落版"
+              }
+            ]
+          },
+          "video": {
+            "src": "/assets/chaoneng/promo.mp4",
+            "label": "品牌微电影 · 完整成片"
+          },
+          "short": "微电影"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "name": "策划作品",
+      "short": "方案营地",
+      "kind": "gallery",
+      "intro": "卖点、人群、节奏，落成能执行的方案。",
+      "items": [
+        {
+          "layout": "proposal",
+          "title": "《汗卫者联盟》整合营销策划案",
+          "competition": "第 17 届全国大学生广告艺术大赛",
+          "summary": "面向 18–35 岁泛运动人群，针对卖点同质化与低价冲击下的母品牌势能弱势，把护衣、祛味、抑菌、快洗四个功能卖点转译为「情感化运动信仰」，以游戏与英雄 IP 的「悬赏—联盟」叙事立起「汗 / 卫 / 联盟」三层符号，走完话题造势、线下互动到社群留存的完整营销链路。",
+          "kicker": "整合营销策划案 · 2025.03–2025.06 · 国家级三等奖",
+          "phaseLabel": "投放节奏",
+          "metrics": [
+            {
+              "value": "30 页",
+              "label": "整合营销提案"
+            },
+            {
+              "value": "50张+",
+              "label": "主视觉与系列海报"
+            },
+            {
+              "value": "8 类",
+              "label": "周边物料"
+            }
+          ],
+          "phases": [
+            {
+              "name": "「汗」卫启动",
+              "tag": "造话题 · 线上",
+              "actions": [
+                "运动刺客通缉令",
+                "微电影《汗卫·自由方程式》"
+              ],
+              "time": "2025.07.11–08.14"
+            },
+            {
+              "name": "「汗」卫集结",
+              "tag": "强互动 · 线上+线下",
+              "actions": [
+                "超能 SupNice × 超新星运动会",
+                "超能嘉年华"
+              ],
+              "time": "2025.08.15–08.31"
+            },
+            {
+              "name": "「汗」卫成团",
+              "tag": "高留存 · 线上+线下",
+              "actions": [
+                "城市空投计划",
+                "超小圈大作战"
+              ],
+              "time": "2025.09.01–09.30"
+            }
+          ],
+          "visuals": {
+            "groups": [
+              {
+                "title": "主视觉与阵容海报",
+                "cols": 3,
+                "cells": [
+                  {
+                    "image": "/assets/hanwei/poster-main.jpg",
+                    "label": "嘉年华主视觉海报",
+                    "size": "lg"
+                  },
+                  {
+                    "image": "/assets/hanwei/poster-team.jpg",
+                    "label": "「有点魔法」团体阵容海报"
+                  },
+                  {
+                    "image": "/assets/hanwei/poster-sport.jpg",
+                    "label": "超新星自由行海报"
+                  },
+                  {
+                    "image": "/assets/hanwei/poster-airdrop.jpg",
+                    "label": "汗卫轻装时刻 · 城市空投计划"
+                  }
+                ]
+              },
+              {
+                "title": "话题海报 · 运动刺客",
+                "cols": 3,
+                "cells": [
+                  {
+                    "image": "/assets/hanwei/poster-wanted.jpg",
+                    "label": "运动刺客图鉴 · 话题海报"
+                  },
+                  {
+                    "image": "/assets/hanwei/poster-bacteria.jpg",
+                    "label": "汗渍细菌刺客海报",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/poster-shrink.jpg",
+                    "label": "衣物变形刺客海报",
+                    "size": "sm"
+                  }
+                ]
+              },
+              {
+                "title": "嘉年华现场",
+                "cells": [
+                  {
+                    "image": "/assets/hanwei/venue-zones.jpg",
+                    "label": "五大体验区 · 嘉年华现场",
+                    "size": "lg"
+                  },
+                  {
+                    "image": "/assets/hanwei/hero-station.jpg",
+                    "label": "超能补给站"
+                  },
+                  {
+                    "image": "/assets/hanwei/venue-box.jpg",
+                    "label": "超能空投站装置"
+                  },
+                  {
+                    "image": "/assets/hanwei/venue-map.jpg",
+                    "label": "嘉年华场地平面"
+                  },
+                  {
+                    "image": "/assets/hanwei/venue-route.jpg",
+                    "label": "嘉年华路线图"
+                  }
+                ]
+              },
+              {
+                "title": "五力子活动海报",
+                "cols": 5,
+                "cells": [
+                  {
+                    "image": "/assets/hanwei/power-surf.jpg",
+                    "label": "乘风破浪力 · 冲浪",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/power-swim.jpg",
+                    "label": "幸福超能力 · 潜水",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/power-kayak.jpg",
+                    "label": "团魂爆发力 · 皮划艇",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/power-archery.jpg",
+                    "label": "向上生长力 · 攀岩",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/power-climb.jpg",
+                    "label": "超能出圈力 · 射箭",
+                    "size": "sm"
+                  }
+                ]
+              },
+              {
+                "title": "线下投放广告",
+                "cols": 3,
+                "cells": [
+                  {
+                    "image": "/assets/hanwei/ad-screen.jpg",
+                    "label": "场内大屏广告"
+                  },
+                  {
+                    "image": "/assets/hanwei/ad-metro.jpg",
+                    "label": "地铁灯箱广告",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/ad-escalator.jpg",
+                    "label": "扶梯海报场景",
+                    "size": "sm"
+                  }
+                ]
+              },
+              {
+                "title": "周边与 H5 物料",
+                "small": true,
+                "cols": 3,
+                "cells": [
+                  {
+                    "image": "/assets/hanwei/merch-shirt.png",
+                    "label": "联名 T 恤"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-backpack.jpg",
+                    "label": "联名双肩包"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-bag.jpg",
+                    "label": "帆布袋",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-ticket.jpg",
+                    "label": "嘉年华入场券",
+                    "size": "lg"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-cup.jpg",
+                    "label": "随行杯",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-card.jpg",
+                    "label": "联名卡片",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-phone.jpg",
+                    "label": "手机壳",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-badge.png",
+                    "label": "圆形徽章",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-sticker.png",
+                    "label": "表情包贴纸",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-socks.jpg",
+                    "label": "运动袜",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/merch-stickersheet.png",
+                    "label": "贴纸套装",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/venue-arch.png",
+                    "label": "嘉年华拱门装置",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/venue-sign.png",
+                    "label": "活动指路牌",
+                    "size": "sm"
+                  },
+                  {
+                    "image": "/assets/hanwei/h5-sticker.jpg",
+                    "label": "你的表情包有多强",
+                    "size": "h5"
+                  },
+                  {
+                    "image": "/assets/hanwei/h5-score.jpg",
+                    "label": "战力值测试",
+                    "size": "h5"
+                  }
+                ]
+              }
+            ]
+          },
+          "short": "整合营销策划案"
+        }
+      ]
+    }
+  ]
+}
